@@ -1,5 +1,19 @@
 [
   {
+    "job_id": "2495e70243e7b911",
+    "title": "Senior Solutions Architect",
+    "company": "gitlab",
+    "location": "Remote, Germany",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8968272002",
+    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt; &lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt; &lt;p&gt",
+    "source": "greenhouse",
+    "posted_at": "2026-12-04T06:48:06-05:00",
+    "fit_score": 45,
+    "reasoning": "The candidate possesses strong cloud and backend development experience, along with cybersecurity research, which aligns with GitLab's focus on secure DevSecOps. However, the resume targets a Werkstudent role and lacks senior-level architecture experience, specific GitLab CI/CD expertise, and extensive DevSecOps track record required for a Senior Solutions Architect. Consequently, the overall fit is moderate but below the senior threshold.",
+    "cover_letter_opener": "I am excited to bring my cloud‑native security and AI integration expertise to GitLab’s innovative AI‑driven DevSecOps platform.",
+    "scored_at": "2026-12-04T14:11:22.758Z"
+  },
+  {
     "job_id": "4a86d7a6fa0c6ba7",
     "title": "Commercial Account Executive, Named - East",
     "company": "gitlab",
